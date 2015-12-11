@@ -296,7 +296,7 @@ WHERE m.MerchantGUID = @MerchantGuid;",
         }
 ```
 
-###After: Dapper.SimpleLoad Auto-Query with Desired Object Types
+###After: Dapper.SimpleLoad auto-query
 
 ```c#
         public MerchantMasterDto GetMerchantByGuid(Guid merchantGuid)
