@@ -1,7 +1,5 @@
 * [[Overview|Configuring-the-behaviour-of-Dapper.SimpleLoad-with-attributes#overview]]
-* [[Attribute reference|Configuring-the-behaviour-of-Dapper.SimpleSave-with-attributes#attribute-reference]]
-* [[Relationship cardinality attributes|Configuring-the-behaviour-of-Dapper.SimpleSave-with-attributes#relationship-cardinality-attributes]]
-* [[Example|Configuring-the-behaviour-of-Dapper.SimpleSave-with-attributes#example]]
+* [[Attribute reference|Configuring-the-behaviour-of-Dapper.SimpleLoad-with-attributes#attribute-reference]]
 
 ##Overview
 
