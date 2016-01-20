@@ -44,7 +44,7 @@ public static IList<T1> AutoQuery<T1>(
 
 ```
 
-TODO: how to use these - it's mostly an explanation of how SimpleLoad uses the list of types to build a query.
+TODO: how to use these - it's mostly an explanation of how SimpleLoad uses the list of types to build a query. This is really something for the tutorial.
 
 ##Mapping to objects using a query with a custom `WHERE` clause
 
